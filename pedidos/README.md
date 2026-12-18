@@ -4,3 +4,10 @@
 
 - Moneda: pesos mexicanos (MXN).
 - Horas en formato de 24 h. Todas las horas que da la aplicación son de la tarde (PM).
+
+## Campos de ganancias
+
+- `total_generado_pedido`: lo que genera el pedido en sí.
+- `recompensas_pedido`: lo que da la plataforma (DiDi).
+- `agradecimiento`: lo que da el cliente, como una propina.
+- Si la aplicación no muestra recompensas o agradecimiento, la celda queda vacía: en ese pedido nadie dio ese concepto.
