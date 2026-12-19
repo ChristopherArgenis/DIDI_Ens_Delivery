@@ -82,17 +82,20 @@ En 7 de 11 pedidos (2, 3, 4, 7, 8, 10 y 11), el tiempo de entrega que da la apli
 
 ## Contra el salario mínimo 2026
 
-Ensenada está en la Zona Libre de la Frontera Norte (ZLFN). Salario mínimo 2026: **440.87 MXN diarios** en la ZLFN y 315.04 en el resto del país. Por hora se toma una jornada de 8 h: 55.11 MXN/h (ZLFN) y 39.38 MXN/h (general).
+Solo cuenta el tiempo haciendo repartos. El tiempo entre pedidos es tiempo libre de Alex.
 
-| Medida de Alex (14–16 dic) | MXN/h | % del mínimo ZLFN por hora |
-|---|---|---|
-| Por hora del lapso (10.95 h), solo aplicación | 21.63 | 39 % |
-| Por hora del lapso, con la propina en efectivo | 25.28 | 46 % |
-| Por hora ocupada (4.47 h), solo aplicación | 53.03 | 96 % |
-| Por hora ocupada, con la propina en efectivo | 61.99 | 112 % |
+Ensenada está en la Zona Libre de la Frontera Norte (ZLFN). Salario mínimo 2026: **440.87 MXN diarios**, que con una jornada de 8 h son **55.11 MXN/h** (resto del país: 315.04 diarios, 39.38 MXN/h).
 
-- Por día: 77.09, 43.18 y 116.60 MXN, contra 440.87 del mínimo diario (17 %, 10 % y 26 %). Los tres días juntos (236.87) son el 18 % de tres días de salario mínimo (1,322.61).
-- Al ritmo del lapso, llegar a 440.87 en un día tomaría unas 20 h. Al ritmo de las horas ocupadas, unas 8.3 h de entregas continuas.
-- Son ingresos brutos: no se descuentan gasolina, desgaste del vehículo ni datos del celular, y no incluyen prestaciones. El tiempo conectado real es mayor que el lapso, así que el pago real por hora es menor que el de la tabla.
+| Día | Horas repartiendo | Ganó (aplicación) | MXN/h | % del mínimo por hora |
+|---|---|---|---|---|
+| 14 dic | 1.40 | 77.09 | 55.06 | 100 % |
+| 15 dic | 1.27 | 43.18 | 34.09 | 62 % |
+| 15 dic, con propina en efectivo | 1.27 | 83.18 | 65.67 | 119 % |
+| 16 dic | 1.80 | 116.60 | 64.78 | 118 % |
+| **Total** | **4.47** | **236.87** | **53.03** | **96 %** |
+| **Total, con propina en efectivo** | 4.47 | 276.87 | 61.99 | 112 % |
+
+- Por el mínimo, esas 4.47 h valen 246.15 MXN. Alex ganó 9.28 MXN menos con la aplicación, y 30.72 MXN más contando la propina en efectivo.
+- Son ingresos brutos: no se descuentan gasolina, desgaste del vehículo ni datos del celular, y no incluyen prestaciones.
 
 Fuentes: [Expansión](https://expansion.mx/economia/2026/01/05/salario-minimo-2026), [EY](https://www.ey.com/content/dam/ey-unified-site/ey-com/es-mx/technical/tax/documents/ey-law-flash-incremento-salarios-minimos-2026.pdf), [IDC](https://idconline.mx/laboral/2025/12/09/ya-es-oficial-el-monto-de-los-salarios-minimos-del-2026).
