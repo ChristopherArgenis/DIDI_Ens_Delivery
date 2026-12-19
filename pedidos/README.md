@@ -14,7 +14,6 @@
 | `total_generado_pedido` | Lo que genera el pedido en sí. |
 | `recompensas_pedido` | Lo que da la plataforma (DiDi). |
 | `agradecimiento` | Lo que da el cliente, como una propina. |
-| `propina_efectivo` | Propina en efectivo que dio el cliente, aparte de la aplicación. La reporta el usuario; la aplicación no la muestra. |
 | `total` | Total que muestra la aplicación. |
 | `establecimiento` | Lugar de recolección, tal como lo nombra la aplicación. Puede ser cualquier sitio: restaurante, farmacia, tienda, residencia u otro. |
 | `distancia_recoleccion_km` | Distancia hasta la recolección, en kilómetros. |
@@ -27,3 +26,9 @@
 ## Celdas vacías
 
 Si un pedido llega sin desglose, no hubo recompensas de la plataforma ni agradecimiento del cliente: esas celdas quedan vacías y el total generado del pedido es igual al total.
+
+## Casos atípicos
+
+`extras_atipicos.csv`: datos raros que no da la aplicación y que no son normales, pero que pasaron y no se pueden ignorar. Se une con `pedidos.csv` por la columna `pedido`; en los pedidos que no aparecen ahí, esas columnas quedan vacías.
+
+- `propina_efectivo`: propina en efectivo que el cliente dio aparte de la aplicación (pedido 6: 40 pesos).
