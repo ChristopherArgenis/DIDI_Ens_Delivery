@@ -1,5 +1,6 @@
-pedido,establecimiento,calle,numero,colonia,ciudad,estado,codigo_postal,plaza,esquina
-1,Little Caesars (Nuevo Ensenada 100),Avenida Reforma,251,Nuevo Ensenada,Ensenada,Baja California,22880,,
-2,Easy Wraps (Nueva Ensenada),Avenida Abelardo L. Rodríguez,64,Nueva Ensenada,Ensenada,Baja California,22800,,
-3,Subway (48054),Avenida Reforma,116,Bahía,Ensenada,Baja California,22880,Plaza Alis,
-4,Farmacias Benavides-N358 Delante,Avenida Delante,252,Nueva Ensenada,Ensenada,Baja California,22880,,Calle El Sausal 252
+pedido,establecimiento,calle,numero,colonia,ciudad,estado,codigo_postal,plaza,esquina,entre_calles
+1,Little Caesars (Nuevo Ensenada 100),Avenida Reforma,251,Nuevo Ensenada,Ensenada,Baja California,22880,,,
+2,Easy Wraps (Nueva Ensenada),Avenida Abelardo L. Rodríguez,64,Nueva Ensenada,Ensenada,Baja California,22800,,,
+3,Subway (48054),Avenida Reforma,116,Bahía,Ensenada,Baja California,22880,Plaza Alis,,
+4,Farmacias Benavides-N358 Delante,Avenida Delante,252,Nueva Ensenada,Ensenada,Baja California,22880,,Calle El Sausal 252,
+5,McDonald's (Ensenada Reforma),Avenida Reforma,28,Bahía,Ensenada,Baja California,22880,,,Avenida Diamante y Boulevard Ramírez Méndez
