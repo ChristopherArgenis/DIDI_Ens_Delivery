@@ -1,14 +1,28 @@
 # Pedidos
 
-`pedidos.csv`: un pedido por fila, solo con los datos que muestra la aplicación. Una celda vacía significa que la aplicación no dio ese dato.
+`pedidos.csv`: un pedido por fila, solo con los datos que muestra la aplicación.
 
 - Moneda: pesos mexicanos (MXN).
 - Horas en formato de 24 h. Todas las horas que da la aplicación son de la tarde (PM).
 
-## Campos de ganancias
+## Columnas
 
-- `total_generado_pedido`: lo que genera el pedido en sí.
-- `recompensas_pedido`: lo que da la plataforma (DiDi).
-- `agradecimiento`: lo que da el cliente, como una propina.
-- Si la aplicación no muestra recompensas o agradecimiento, la celda queda vacía: en ese pedido nadie dio ese concepto.
-- Regla del usuario: si un pedido llega sin desglose, no hubo recompensas de la plataforma ni agradecimiento del cliente, y el total generado del pedido es igual al total.
+| Columna | Significado |
+|---|---|
+| `pedido` | Número consecutivo del pedido. |
+| `ganancias_totales` | Ganancias totales que muestra la aplicación. |
+| `total_generado_pedido` | Lo que genera el pedido en sí. |
+| `recompensas_pedido` | Lo que da la plataforma (DiDi). |
+| `agradecimiento` | Lo que da el cliente, como una propina. |
+| `total` | Total que muestra la aplicación. |
+| `establecimiento` | Lugar de recolección, tal como lo nombra la aplicación. Puede ser cualquier sitio: restaurante, farmacia, tienda, residencia u otro. |
+| `distancia_recoleccion_km` | Distancia hasta la recolección, en kilómetros. |
+| `distancia_entrega_km` | Distancia hasta la entrega, en kilómetros. |
+| `tiempo_entrega_min` | Tiempo de entrega, en minutos. |
+| `fecha` | Fecha de la entrega (AAAA-MM-DD). |
+| `hora_inicio` | Hora en que empieza el tiempo de entrega. |
+| `hora_fin` | Hora en que termina el tiempo de entrega. |
+
+## Celdas vacías
+
+Si un pedido llega sin desglose, no hubo recompensas de la plataforma ni agradecimiento del cliente: esas celdas quedan vacías y el total generado del pedido es igual al total.
