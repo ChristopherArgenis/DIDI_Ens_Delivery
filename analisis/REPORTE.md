@@ -79,3 +79,20 @@ En 7 de 11 pedidos (2, 3, 4, 7, 8, 10 y 11), el tiempo de entrega que da la apli
 - Hora de conexión y de desconexión de cada día, para medir el tiempo conectado real.
 - Zona o colonia de entrega, para usar el mapa de `mapa_ensenada/`.
 - Pedidos que se rechazaron, si la aplicación los muestra.
+
+## Contra el salario mínimo 2026
+
+Ensenada está en la Zona Libre de la Frontera Norte (ZLFN). Salario mínimo 2026: **440.87 MXN diarios** en la ZLFN y 315.04 en el resto del país. Por hora se toma una jornada de 8 h: 55.11 MXN/h (ZLFN) y 39.38 MXN/h (general).
+
+| Medida de Alex (14–16 dic) | MXN/h | % del mínimo ZLFN por hora |
+|---|---|---|
+| Por hora del lapso (10.95 h), solo aplicación | 21.63 | 39 % |
+| Por hora del lapso, con la propina en efectivo | 25.28 | 46 % |
+| Por hora ocupada (4.47 h), solo aplicación | 53.03 | 96 % |
+| Por hora ocupada, con la propina en efectivo | 61.99 | 112 % |
+
+- Por día: 77.09, 43.18 y 116.60 MXN, contra 440.87 del mínimo diario (17 %, 10 % y 26 %). Los tres días juntos (236.87) son el 18 % de tres días de salario mínimo (1,322.61).
+- Al ritmo del lapso, llegar a 440.87 en un día tomaría unas 20 h. Al ritmo de las horas ocupadas, unas 8.3 h de entregas continuas.
+- Son ingresos brutos: no se descuentan gasolina, desgaste del vehículo ni datos del celular, y no incluyen prestaciones. El tiempo conectado real es mayor que el lapso, así que el pago real por hora es menor que el de la tabla.
+
+Fuentes: [Expansión](https://expansion.mx/economia/2026/01/05/salario-minimo-2026), [EY](https://www.ey.com/content/dam/ey-unified-site/ey-com/es-mx/technical/tax/documents/ey-law-flash-incremento-salarios-minimos-2026.pdf), [IDC](https://idconline.mx/laboral/2025/12/09/ya-es-oficial-el-monto-de-los-salarios-minimos-del-2026).
