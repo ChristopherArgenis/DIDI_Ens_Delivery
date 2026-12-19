@@ -14,6 +14,7 @@
 | `total_generado_pedido` | Lo que genera el pedido en sí. |
 | `recompensas_pedido` | Lo que da la plataforma (DiDi). |
 | `agradecimiento` | Lo que da el cliente, como una propina. |
+| `propina_efectivo` | Propina en efectivo que dio el cliente, aparte de la aplicación. La reporta el usuario; la aplicación no la muestra. |
 | `total` | Total que muestra la aplicación. |
 | `establecimiento` | Lugar de recolección, tal como lo nombra la aplicación. Puede ser cualquier sitio: restaurante, farmacia, tienda, residencia u otro. |
 | `distancia_recoleccion_km` | Distancia hasta la recolección, en kilómetros. |
