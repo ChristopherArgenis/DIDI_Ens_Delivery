@@ -32,3 +32,7 @@ Si un pedido llega sin desglose, no hubo recompensas de la plataforma ni agradec
 `extras_atipicos.csv`: datos raros que no da la aplicación y que no son normales, pero que pasaron y no se pueden ignorar. Se une con `pedidos.csv` por la columna `pedido`; en los pedidos que no aparecen ahí, esas columnas quedan vacías.
 
 - `propina_efectivo`: propina en efectivo que el cliente dio aparte de la aplicación (pedido 6: 40 pesos).
+
+## Pedidos simultáneos
+
+- Pedidos 10 y 11 (16 dic 2026, desde las 18:03): la plataforma le ofreció a Alex los dos al mismo tiempo y los hizo juntos. Los establecimientos estaban uno seguido del otro, en línea recta, y los clientes también.
