@@ -107,8 +107,13 @@ print("Correlaciones (Pearson):\n", p[["total_generado_pedido", "km_total", "dis
 print("Pedidos con agradecimiento:", (p["agradecimiento"] > 0).sum(), "| con recompensa:", (p["recompensas_pedido"] > 0).sum())
 print(p.groupby("marca")["total"].agg(["count", "sum", "mean"]).round(2))
 import numpy as np
-for tipo, g in p.groupby("tipo"):
-    if len(g) > 2:
-        b = np.polyfit(g["km_total"], g["total_generado_pedido"], 1)
-        print("%s (%d): base = %.2f + %.2f * km, r = %.2f" % (tipo, len(g), b[1], b[0], g["km_total"].corr(g["total_generado_pedido"])))
+# Fórmula del pago base: comida/tienda entre semana; luego cuánto se aparta cada grupo.
+p["sabado"] = p["dia_semana"].eq("Saturday")
+ref = p[(p["tipo"] == "comida/tienda") & ~p["sabado"]]
+b = np.polyfit(ref["km_total"], ref["total_generado_pedido"], 1)
+print("Comida entre semana (%d): base = %.2f + %.2f * km, r = %.2f" % (len(ref), b[1], b[0], ref["km_total"].corr(ref["total_generado_pedido"])))
+p["base_sobre_formula"] = p["total_generado_pedido"] - (b[1] + b[0] * p["km_total"])
+print(p.groupby(["tipo", "sabado"])["base_sobre_formula"].agg(["count", "mean"]).round(2))
 print(p.groupby(p["hora_inicio"].str[:2])["total"].agg(["count", "sum"]))
+
+p.drop(columns=["inicio", "fin"]).round(2).to_csv(SALIDA / "pedidos_derivados.csv", index=False)
