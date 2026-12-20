@@ -36,3 +36,4 @@ Si un pedido llega sin desglose, no hubo recompensas de la plataforma ni agradec
 ## Pedidos simultáneos
 
 - Pedidos 10 y 11 (16 dic 2026, desde las 18:03): la plataforma le ofreció a Alex los dos al mismo tiempo y los hizo juntos. Los establecimientos estaban uno seguido del otro, en línea recta, y los clientes también.
+- Pedidos 15 y 16 (18 dic 2026, desde las 17:34): los hizo juntos. El 15 es un paquete y el 16 es de Little Caesars (Ensenada Centro).
