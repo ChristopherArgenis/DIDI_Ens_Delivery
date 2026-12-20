@@ -36,6 +36,7 @@ p["pct_base"] = 100 * p["total_generado_pedido"] / p["total"]
 p["pct_recompensa"] = 100 * p["recompensas_pedido"] / p["total"]
 p["pct_agradecimiento"] = 100 * p["agradecimiento"] / p["total"]
 p["marca"] = p["establecimiento"].str.replace(r"\s*\(.*\)$", "", regex=True).str.replace(r"-.*$", "", regex=True).str.strip()
+p["tipo"] = p["establecimiento"].eq("Paquete").map({True: "paquete", False: "comida/tienda"})
 p["hora_del_dia"] = p["inicio"].dt.hour
 p["dia_semana"] = p["inicio"].dt.day_name()
 
@@ -106,5 +107,8 @@ print("Correlaciones (Pearson):\n", p[["total_generado_pedido", "km_total", "dis
 print("Pedidos con agradecimiento:", (p["agradecimiento"] > 0).sum(), "| con recompensa:", (p["recompensas_pedido"] > 0).sum())
 print(p.groupby("marca")["total"].agg(["count", "sum", "mean"]).round(2))
 import numpy as np
-b = np.polyfit(p["km_total"], p["total_generado_pedido"], 1)
-print("Base ~ km: total_generado = %.2f + %.2f * km" % (b[1], b[0]))
+for tipo, g in p.groupby("tipo"):
+    if len(g) > 2:
+        b = np.polyfit(g["km_total"], g["total_generado_pedido"], 1)
+        print("%s (%d): base = %.2f + %.2f * km, r = %.2f" % (tipo, len(g), b[1], b[0], g["km_total"].corr(g["total_generado_pedido"])))
+print(p.groupby(p["hora_inicio"].str[:2])["total"].agg(["count", "sum"]))
