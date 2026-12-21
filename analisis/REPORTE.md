@@ -112,12 +112,20 @@ Fuentes: [Expansión](https://expansion.mx/economia/2026/01/05/salario-minimo-20
 
 ## Horario
 
-| Hora de inicio | Pedidos | MXN |
-|---|---|---|
-| 12:00–14:59 | 5 | 70.83 |
-| 15:00–16:59 | 6 | 213.74 |
-| 17:00–18:59 | 8 | 183.96 |
+Cada pedido cuenta en la hora en que empezó.
 
+| Hora de inicio | Pedidos | Cuáles | MXN | Promedio por pedido |
+|---|---|---|---|---|
+| 12:00–12:59 | 1 | 1 | 11.14 | 11.14 |
+| 13:00–13:59 | 1 | 2 | 23.17 | 23.17 |
+| 14:00–14:59 | 3 | 3, 5, 12 | 36.52 | 12.17 |
+| 15:00–15:59 | 2 | 7, 13 | 67.38 | 33.69 |
+| 16:00–16:59 | 4 | 4, 14, 17, 18 | **146.36** | **36.59** |
+| **17:00–17:59** | **5** | 6, 8, 9, 15, 16 | 85.69 | 17.14 |
+| 18:00–18:59 | 3 | 10, 11, 19 | 98.27 | 32.76 |
+
+- La hora con más pedidos es de 17:00 a 17:59 (5), y es la más constante: hubo pedidos ahí 4 de los 5 días. La que más dinero dio es de 16:00 a 16:59, por el pedido 18 (76.12).
+- De 16:00 a 18:59 salieron 12 de los 19 pedidos.
 - De 15:00 a 18:40 salieron 14 de los 19 pedidos y el 85 % del dinero.
 - Ningún pedido empezó después de las 18:17 ni terminó después de las 18:37. Como no hay datos de conexión, no se sabe si después no hay pedidos o si Alex ya no estaba conectado.
 - Sugerencia a confirmar: empezar hacia las 15:00, trabajar los sábados y probar algún día quedarse después de las 19:00.
